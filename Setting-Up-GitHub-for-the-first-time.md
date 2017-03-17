@@ -23,3 +23,7 @@ Click "New Repository", and give your repository a name. Note that the name will
 Click `Create Repository`, and then `Setup in Desktop`. ![Desktop Setup](https://github.com/MOCSHM2017/Github_Tutorial/blob/master/Images/setup%20in%20desktoo.png)
 
 This should open GitHub Desktop, and ask you for a location to install the repository. 
+
+### Finishing up
+
+In this tutorial, we have created a GitHub account, set up GitHub Desktop, and created a repository. Check the page on "How to use Git" to learn about committing and syncing changes. 
